@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.nemesisff120.realofake",
+    "sha256_cert_fingerprints": ["B6:03:15:5B:A1:6F:7A:ED:0C:6B:5E:F9:1B:8C:E7:64:F4:9B:47:F9:7F:F3:3C:7E:6A:0F:6F:3D:7D:C2:DC:CE"]
+  }
+}]
