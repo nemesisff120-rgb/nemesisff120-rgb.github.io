@@ -1,8 +1,8 @@
 [{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.nemesisff120.realofake",
-    "sha256_cert_fingerprints": ["B6:03:15:5B:A1:6F:7A:ED:0C:6B:5E:F9:1B:8C:E7:64:F4:9B:47:F9:7F:F3:3C:7E:6A:0F:6F:3D:7D:C2:DC:CE"]
-  }
-}]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.nemesisff120.realofake",
+        "sha256_cert_fingerprints": ["4B:77:33:DA:69:9F:C9:38:6C:AA:09:5A:CC:61:A6:C4:B1:DF:90:13:9C:66:2D:9E:C2:E6:7D:6C:6A:E1:0A:D0"]
+      }
+    }]
